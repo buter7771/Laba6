@@ -16,9 +16,12 @@
 ---
 
 ##  Структура проекта
-laba6/
+
+```
+lab6_arima/
 ├── data/
-│ └── daily-min-temperatures.csv # исходные данные
+│   └── daily-min-temperatures.csv
 ├── notebooks/
-│ └── lab6_analysis.ipynb # Jupyter Notebook с кодом
-└── README.md # описание проекта
+│   └── lab6_analysis.ipynb
+└── README.md
+```
